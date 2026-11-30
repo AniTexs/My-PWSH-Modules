@@ -12,7 +12,7 @@
     RootModule        = 'PS.Capa.CapaOne.psm1'
 
     # Version number of this module.
-    ModuleVersion     = '0.1.3'
+    ModuleVersion     = '0.1.4'
 
     # Supported PSEditions
     # CompatiblePSEditions = @()
@@ -114,7 +114,7 @@
             # IconUri = ''
 
             # ReleaseNotes of this module
-            ReleaseNotes = 'Added possiblity for changing to a sub-organization using Set-CapaOneOrginazation, and viewing available organizations using Get-CapaOneOrginazation.'
+            ReleaseNotes = 'Added CustomInventory retrieval in Get-CapaOneDeviceInventory.'
 
             # Prerelease string of this module
             # Prerelease = ''
