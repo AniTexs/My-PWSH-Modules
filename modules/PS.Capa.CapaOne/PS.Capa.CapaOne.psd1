@@ -76,7 +76,7 @@
     'Get-CapaOneMDMAppleCertificate', 'Get-CapaOneMDMAppleConfiguration', 'Get-CapaOneMDMAppleEndpoint', 
     'Get-CapaOneMDMAppleEnrollmentConfiguration', 'Get-CapaOneMDMAppleVPP', 'Get-CapaOneReport', 'Get-CapaOneSessionVariable', 
     'Get-CapaOneTag', 'Get-CapaOneUser', 'Get-CapaOneUserProfile', 'New-CapaOneGroup', 'Remove-CapaOneDeviceFromGroup', 
-    'Remove-CapaOneGroup', 'Sync-CapaOneIntegration', 'Update-CapaOneGroup','Get-CapaOneOrginazation', 'Set-CapaOneOrginazation')
+    'Remove-CapaOneGroup', 'Sync-CapaOneIntegration', 'Update-CapaOneGroup','Get-CapaOneOrginazation', 'Set-CapaOneOrginazation','Get-CapaOneApplicationDevice')
 
     # Cmdlets to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no cmdlets to export.
     CmdletsToExport   = '*'
@@ -114,7 +114,7 @@
             # IconUri = ''
 
             # ReleaseNotes of this module
-            ReleaseNotes = 'Added CustomInventory retrieval in Get-CapaOneDeviceInventory.'
+            ReleaseNotes = 'Added Get-CapaOneApplicationDevice cmdlet for retrieving application devices from CapaOne.'
 
             # Prerelease string of this module
             # Prerelease = ''
